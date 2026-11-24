@@ -38,4 +38,3 @@ npm run test:integration   # exige a stack no ar (docker compose up -d)
 ```
 
 ## Vídeo de apresentação
-https://drive.google.com/file/d/1LKMtLvRQkN-tC62XPqfZPxq--51htY4I/view?usp=sharing
