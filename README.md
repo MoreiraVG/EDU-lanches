@@ -38,3 +38,4 @@ npm run test:integration   # exige a stack no ar (docker compose up -d)
 ```
 
 ## Vídeo de apresentação
+https://drive.google.com/file/d/1zj2cA9vdP7e918c10CW82_IQsiFZ05Mn/view?usp=drivesdk
